@@ -1,0 +1,162 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+}
+
+/* Container */
+.container {
+    background: #ffffff;
+    width: 450px;
+    padding: 35px 30px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #333;
+}
+
+/* Form Elements */
+form input,
+form select,
+form button {
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 14px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* Input & Select Focus */
+form input:focus,
+form select:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 8px rgba(79, 70, 229, 0.3);
+    outline: none;
+}
+
+/* Dropdown Section */
+.dropdown {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+/* Select Box with Icon */
+.select-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #ddd;
+    padding: 8px 10px;
+    border-radius: 8px;
+    flex: 1;
+    transition: 0.3s;
+}
+
+.select-container:hover {
+    border-color: #4f46e5;
+}
+
+/* Flag Image */
+.select-container img {
+    width: 28px;
+    height: 20px;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+/* Select inside container */
+.select-container select {
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    background: transparent;
+    cursor: pointer;
+}
+
+/* Exchange Icon */
+.dropdown i {
+    font-size: 20px;
+    color: #4f46e5;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dropdown i:hover {
+    transform: rotate(180deg);
+}
+
+/* Button */
+form button {
+    margin-top: 20px;
+    background: #4f46e5;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #4338ca;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+    .container {
+        width: 90%;
+        padding: 25px;
+    }
+}
+
+.msg {
+    margin-top: 20px;
+    padding: 14px 18px;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    border-radius: 10px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+}
+
+.select-container img {
+    width: 40px;       /* increase size */
+    height: 28px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.select-container {
+    display: flex;
+    justify-content: center;   /* center horizontally */
+    align-items: center;       /* center vertically */
+    gap: 10px;
+}
